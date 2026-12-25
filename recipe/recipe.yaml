@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   python_min: "3.12"
-  version: "4.1.0"
+  version: "5.0.0"
 
 package:
   name: patool
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/patool/patool-${{ version }}.tar.gz
-  sha256: 54c669b2af0f5e46d59a53f02ca4f83d53b3a7a25d50e97778582da7cea65daf
+  sha256: 274e654cba36c6c3340ea54eb744e935a433c8bf8c99767818a6460650d7e62d
 
 build:
   number: 0
